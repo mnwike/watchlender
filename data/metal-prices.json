@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "source": {
     "name": "MetalCharts",
     "url": "https://metalcharts.org/gold-price-in-gbp"
   },
   "perOzGBP": {
-    "gold": 2796.43,
-    "silver": 33.81,
-    "platinum": 1030.8
+    "gold": 2782.81,
+    "silver": 33.34,
+    "platinum": 1006.97
   }
 }
